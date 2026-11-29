@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbedf4">
+  <title>Для моєї принцеси 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <div class="floating-hearts" aria-hidden="true"><span>♡</span><span>♥</span><span>✧</span><span>♡</span><span>♥</span><span>♡</span></div>
+
+  <main class="site">
+    <header class="topbar">
+      <div class="brand"><span class="brand-heart">♡</span> маленький світ для тебе</div>
+      <div class="made-with">зроблено з любов’ю <span>✿</span></div>
+    </header>
+
+    <div class="progress-area">
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-labels"><span id="stepLabel">01 / 11</span><span>твоя маленька історія</span></div>
+    </div>
+
+    <section class="screen active" data-screen="0">
+      <article class="hero-card">
+        <div class="eyebrow">✦ особливе повідомлення ✦</div>
+        <h1>Для моєї<br><em>принцеси</em></h1>
+        <p class="intro">Я приготував для тебе дещо маленьке, але дуже щире…</p>
+
+        <div class="cats" aria-hidden="true">
+          <div class="kitty kitty-one"><i class="ear ear-l"></i><i class="ear ear-r"></i><div class="kitty-face">♡</div><i class="blush blush-l"></i><i class="blush blush-r"></i></div>
+          <div class="kitty kitty-two"><i class="ear ear-l"></i><i class="ear ear-r"></i><div class="kitty-face">♥</div><i class="blush blush-l"></i><i class="blush blush-r"></i></div>
+          <span class="cat-spark spark-a">✧</span><span class="cat-spark spark-b">♡</span><span class="cat-spark spark-c">✦</span>
+        </div>
+
+        <div class="scratch-wrap">
+          <div class="scratch-under">
+            <span class="under-small">ТУТ Є ДЕЩО ДЛЯ ТЕБЕ</span>
+            <strong>Ти — моє особливе диво 💗</strong>
+            <span>Я радий, що ти є в моєму житті</span>
+          </div>
+          <canvas id="scratchCanvas" aria-label="Сотри рожевий шар пальчиком або мишкою"></canvas>
+          <div class="scratch-tip" id="scratchTip">♡ Проведи пальчиком або мишкою, щоб стерти ♡</div>
+        </div>
+        <button class="main-button" id="startButton">Почати нашу історію <span>→</span></button>
+        <div class="tiny-hint">не поспішай, тут усе для тебе</div>
+      </article>
+    </section>
+
+    <section class="screen" data-screen="1">
+      <article class="paper-card">
+        <div class="section-emoji">💌</div><div class="eyebrow">трохи від мене</div>
+        <h2>Хочу тобі дещо сказати</h2>
+        <p class="lead">Можливо, не завжди виходить правильно підібрати слова, але я хочу, щоб ти знала…</p>
+        <div class="letter">
+          <p>Мені подобається наше спілкування, твої усмішки, твій голос і навіть ті маленькі моменти, які, здається, для інших нічого не означають.</p>
+          <p>Я не хочу квапити події чи обіцяти неможливе. Просто хочу бути поруч, пізнавати тебе і створювати з тобою щось справжнє.</p>
+          <p class="letter-sign">Обіймаю подумки ♡</p>
+        </div>
+        <button class="main-button next-button">Читати далі <span>→</span></button>
+      </article>
+    </section>
+
+    <section class="screen" data-screen="2">
+      <article class="paper-card">
+        <div class="section-emoji">🌷</div><div class="eyebrow">маленькі деталі</div>
+        <h2>Що мені в тобі подобається</h2>
+        <p class="lead">Не один пункт і навіть не два. Просто деякі речі, які роблять тебе тобою.</p>
+        <div class="reason-grid">
+          <div class="reason"><span>😊</span><b>Твоя усмішка</b><small>від неї стає тепліше</small></div>
+          <div class="reason"><span>✨</span><b>Твій характер</b><small>у ньому є щось особливе</small></div>
+          <div class="reason"><span>🎧</span><b>Твій голос</b><small>його хочеться слухати</small></div>
+          <div class="reason"><span>💗</span><b>Твоя ніжність</b><small>навіть у дрібницях</small></div>
+        </div>
+        <button class="main-button next-button">Іще трішки <span>→</span></button>
+      </article>
+    </section>
+
+    <section class="screen" data-screen="3">
+      <article class="paper-card">
+        <div class="section-emoji">🐾</div><div class="eyebrow">одне маленьке нагадування</div>
+        <h2>Звичайні миті — особливі</h2>
+        <p class="lead">Мені подобається думка, що з правильною людиною навіть звичайний день може стати одним із найкращих.</p>
+        <div class="quote-box"><span>“</span><p>Найцінніше — не ідеальні моменти, а людина, з якою навіть звичайний день стає особливим.</p><span>”</span></div>
+        <button class="main-button next-button">Це мило 💗 <span>→</span></button>
+      </article>
+    </section>
+
+    <section class="screen" data-screen="4">
+      <article class="paper-card">
+        <div class="section-emoji">🌙</div><div class="eyebrow">про наші моменти</div>
+        <h2>Хочу більше спільних спогадів</h2>
+        <p class="lead">Не обов’язково щось грандіозне. Іноді достатньо простої прогулянки, кави та твоєї руки в моїй.</p>
+        <div class="memory-list">
+          <div class="memory"><span>☕</span><div><b>Тепла кава</b><small>і розмови, які не хочеться завершувати</small></div></div>
+          <div class="memory"><span>🌆</span><div><b>Вечірнє місто</b><small>і довга прогулянка без маршруту</small></div></div>
+          <div class="memory"><span>🎬</span><div><b>Затишний вечір</b><small>фільм, сміх і обійми</small></div></div>
+        </div>
+        <button class="main-button next-button">Мені теж цього хочеться <span>→</span></button>
+      </article>
+    </section>
+
+    <section class="screen" data-screen="5">
+      <article class="paper-card">
+        <div class="section-emoji">💭</div><div class="eyebrow">маленька мрія</div>
+        <h2>Уяви наш ідеальний день</h2>
+        <p class="lead">Нікуди не поспішаємо. Просто проводимо час разом і радіємо, що нарешті поруч.</p>
+        <div class="dream-card"><div class="sun">☀️</div><b>День, який хочеться повторити</b><p>Трохи пригод, щирих розмов, смачної їжі та багато-багато обіймів.</p><div class="dream-hearts">♡　♡　♡</div></div>
+        <button class="main-button next-button">Далі, моя хороша <span>→</span></button>
+      </article>
+    </section>
+
+    <section class="screen" data-screen="6">
+      <article class="paper-card">
+        <div class="section-emoji">🎁</div><div class="eyebrow">для тебе є подарунок</div>
+        <h2>Відкриєш?</h2>
+        <p class="lead">Натисни на коробочку. Усередині — дещо важливе для мене.</p>
+        <button class="gift" id="giftButton" aria-label="Відкрити подарунок"><span class="gift-bow">♡</span><span class="gift-box">🎁</span></button>
+        <p class="gift-message" id="giftMessage">Ти — людина, якій хочеться дарувати тепло. 💗</p>
+        <button class="main-button next-button">Продовжити <span>→</span></button>
+      </article>
+    </section>
+
+    <section class="screen" data-screen="7">
+      <article class="paper-card">
+        <div class="section-emoji">🤍</div><div class="eyebrow">без поспіху</div>
+        <h2>Я не хочу нічого форсувати</h2>
+        <p class="lead">Мені важливо, щоб нам обом було комфортно. Щоб ми могли говорити чесно, чути одне одного і не боятися бути справжніми.</p>
+        <div class="promise-list"><div>♡ Давати одне одному час</div><div>♡ Не робити поспішних висновків</div><div>♡ Говорити про те, що відчуваємо</div><div>♡ Берегти те хороше, що між нами є</div></div>
+        <button class="main-button next-button">Є ще дещо… <span>→</span></button>
+      </article>
+    </section>
+
+    <section class="screen" data-screen="8">
+      <article class="paper-card">
+        <div class="section-emoji">🌸</div><div class="eyebrow">твоя думка важлива</div>
+        <h2>Чого б тобі хотілося?</h2>
+        <p class="lead">Мені цікаво дізнатися, що приносить тобі радість.</p>
+        <div class="choice-cloud" id="wishChoices">
+          <button class="choice" type="button" data-value="Більше прогулянок">🌿 Прогулянок</button>
+          <button class="choice" type="button" data-value="Затишних вечорів">🕯️ Затишних вечорів</button>
+          <button class="choice" type="button" data-value="Подорожей">🚗 Подорожей</button>
+          <button class="choice" type="button" data-value="Сюрпризів">🎀 Сюрпризів</button>
+          <button class="choice" type="button" data-value="Більше розмов">💬 Розмов</button>
+          <button class="choice" type="button" data-value="Спільних пригод">✨ Пригод</button>
+        </div>
+        <button class="main-button next-button">Тепер до найцікавішого <span>→</span></button>
+      </article>
+    </section>
+
+    <section class="screen" data-screen="9">
+      <article class="paper-card form-card">
+        <div class="section-emoji">🗓️</div><div class="eyebrow">наша перша зустріч</div>
+        <h2>Давай сплануємо її разом</h2>
+        <p class="lead">Обирай усе, чого тобі хочеться. Я врахую кожне побажання 💗</p>
+        <form id="dateForm">
+          <fieldset><legend>Що хочеш робити?</legend><div class="check-grid">
+            <label><input type="checkbox" name="activity" value="Прогулятися"><span>🌳 Прогулятися</span></label>
+            <label><input type="checkbox" name="activity" value="Посидіти в кафе"><span>☕ Кафе</span></label>
+            <label><input type="checkbox" name="activity" value="Сходити в кіно"><span>🎬 Кіно</span></label>
+            <label><input type="checkbox" name="activity" value="Поїхати кудись"><span>🚗 Поїздка</span></label>
+            <label><input type="checkbox" name="activity" value="Погуляти торговим центром"><span>🛍️ ТЦ</span></label>
+            <label><input type="checkbox" name="activity" value="Затишно провести час"><span>🧸 Затишок</span></label>
+          </div></fieldset>
+          <fieldset><legend>Що будемо смакувати?</legend><div class="check-grid">
+            <label><input type="checkbox" name="food" value="Кава та десерт"><span>🍰 Кава й десерт</span></label>
+            <label><input type="checkbox" name="food" value="Піца"><span>🍕 Піца</span></label>
+            <label><input type="checkbox" name="food" value="Суші"><span>🍣 Суші</span></label>
+            <label><input type="checkbox" name="food" value="Щось інше"><span>😋 Щось інше</span></label>
+          </div></fieldset>
+          <div class="form-fields">
+            <label class="field">Який настрій?
+              <select name="mood"><option value="Романтичний">💗 Романтичний</option><option value="Веселий">😄 Веселий</option><option value="Спокійний">🌿 Спокійний</option><option value="Як піде">✨ Як піде</option></select>
+            </label>
+            <label class="field">Бажана дата<input type="date" name="date" id="dateInput"></label>
+            <label class="field">Бажаний час<input type="time" name="time"></label>
+          </div>
+          <label class="field">Свої побажання<textarea name="notes" rows="3" placeholder="Наприклад: хочу на захід сонця або маю особливу ідею…"></textarea></label>
+          <button class="main-button submit-button" type="submit">Надіслати мої побажання 💌</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </article>
+    </section>
+
+    <section class="screen" data-screen="10">
+      <article class="paper-card final-card">
+        <div class="final-stars">✦　♡　✦</div><div class="eyebrow">і наостанок</div>
+        <h2>Дякую, що ти є</h2>
+        <p class="lead">Я не знаю, як складеться наша історія, але мені дуже хочеться, щоб у ній було багато щирості, тепла й усмішок.</p>
+        <div class="big-heart">♥</div>
+        <p class="final-line">Ти особлива. Не забувай про це.</p>
+        <div class="final-sign">Твій Олексій<br><span>(Татко🫣)</span></div>
+        <button class="text-button" id="restartButton">Переглянути ще раз ↺</button>
+      </article>
+    </section>
+
+    <nav class="navigation" aria-label="Навігація сайтом">
+      <button class="nav-button" id="backButton" disabled>← Назад</button>
+      <div class="dots" id="dots"></div>
+      <button class="nav-button" id="nextButton">Далі →</button>
+    </nav>
+    <footer>з теплом, тільки для тебе <span>♡</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
